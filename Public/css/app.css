@@ -1,0 +1,101 @@
+:root {
+    --color-bd: #181824;
+    --color-title: #fff4ff;
+    --color-placholder: #686a81;
+    --color-card: #25273b;
+    --first-color-btn: #73aad9;
+    --scond-color-btn: #be95be;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--color-bd);
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-inline: 25vw;
+    text-transform: uppercase;
+    color: var(--color-title);
+}
+
+.title i {
+    font-size: 30px;
+}
+
+.parent {
+    background-image: url('../images/images/bg-desktop-dark.jpg');
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10vh;
+}
+
+.child2 {
+    display: flex;
+    margin-inline: 25vw;
+    position: relative;
+
+}
+
+.child2 input {
+    width: 100%;
+    padding-block: 3vh;
+    padding-inline-start: 3vw;
+    background-color: var(--color-card);
+    border: none;
+}
+
+.child2 input:focus {
+    outline: none;
+}
+
+.child2 button {
+    position: absolute;
+    right: 3vw;
+    top: 3vh;
+    border: none;
+    background: none;
+    color: var(--color-placholder);
+    cursor: pointer;
+}
+
+.child2 input::placeholder {
+    color: var(--color-placholder);
+    text-transform: capitalize;
+    font-size: 16px;
+}
+.list{
+    margin-inline: 25vw;
+    background-color: var(--color-card);
+    background-color: var(--color-card);
+    height: 60vh;
+    position: absolute;
+    top: 35%;
+    z-index: 99;
+    width: 50%;  
+}
+.task{
+    padding-block: 3vh;
+    padding-inline-start:3vw ;
+    text-transform: capitalize;
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    color: var(--color-title);
+    border-bottom: 1px solid var(--color-placholder);
+}
+.task .btn{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1px solid var(--color-placholder);
+    background-image: linear-gradient(to bottom,var(--first-color-btn),var(--scond-color-btn));
+}
