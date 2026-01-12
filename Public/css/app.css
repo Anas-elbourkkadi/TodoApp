@@ -81,6 +81,7 @@ body {
     top: 35%;
     z-index: 99;
     width: 50%;  
+    overflow-y: scroll;
 }
 .task{
     padding-block: 3vh;
@@ -89,8 +90,13 @@ body {
     display: flex;
     align-items: center;
     gap: 1vw;
-    color: var(--color-title);
     border-bottom: 1px solid var(--color-placholder);
+}
+.sentence{
+    color: var(--color-title);
+}
+.tasktext{
+    color:var(--color-placholder);
 }
 .task .btn{
     width: 20px;
